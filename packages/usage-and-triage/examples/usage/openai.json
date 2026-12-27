@@ -1,0 +1,12 @@
+{
+  "fiveHour": { "percent": 30, "label": "5-hour limit", "resetsAtISO": "2099-01-01T05:00:00Z" },
+  "weekly": { "percent": 10, "label": "Weekly limit", "resetsAt": 4070908800 },
+  "live": {
+    "ok": true,
+    "takenAtISO": "2099-01-01T00:00:00Z",
+    "ageSeconds": 60,
+    "planType": "example-plan",
+    "resetCreditsAvailable": 1,
+    "meterNote": "Example reading served by the example usage service."
+  }
+}

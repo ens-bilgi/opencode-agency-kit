@@ -1,0 +1,12 @@
+{
+  "primary": "a-small",
+  "pool": [
+    { "id": "a-small", "model": "provider-a/model-small#high" },
+    { "id": "b-small", "model": "provider-b/model-small#high" },
+    { "id": "c-large", "model": "provider-c/model-large#max" },
+    { "id": "d-small", "model": "provider-d/model-small#high" },
+    { "id": "direct-stateless", "model": "provider-direct:model-small" }
+  ],
+  "fallback_order": ["c-large", "d-small", "direct-stateless"],
+  "coding_fallback_order": ["b-small", "c-large", "d-small", "direct-stateless"]
+}

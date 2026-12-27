@@ -1,0 +1,7 @@
+#:schema ../node_modules/@opencode/plugin/gui-experimental/plugin.schema.json
+id = "usage-and-triage"
+name = "Usage pills + Triage"
+version = "1.1.2"
+contract = "1.22"
+description = "Claude/OpenAI (Codex)/Go/Nexus usage pills and detail popover, the Triage panel (what needs you, the tree of all sessions, what is coming and how projects stand), and Quote: pick a part of a message by touch to quote or copy it. All data comes through the server half's allowlist and this server's own sessions; this plugin reads no credential."
+capabilities = ["server-rpc"]

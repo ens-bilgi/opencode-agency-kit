@@ -1,0 +1,10 @@
+{
+  "snapshot": {
+    "takenAtISO": "2099-01-01T00:00:00Z",
+    "ageSeconds": 60,
+    "windows": {
+      "five_hour": { "percent": 10, "label": "5-hour limit", "lastPercent": 30, "resetsAtISO": "2099-01-01T05:00:00Z" },
+      "seven_day": { "percent": 20, "label": "Weekly limit", "lastPercent": 10, "resetsAt": 4070908800 }
+    }
+  }
+}

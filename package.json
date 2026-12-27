@@ -1,0 +1,10 @@
+{
+  "name": "opencode-agency-kit",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "description": "OpenCode 2 add-ons for a small agency running several coding agents at once: usage pills and a triage panel, a Keychain write guard, a tool-output redactor, and a spawn model guard.",
+  "scripts": {
+    "test": "node --test packages/usage-and-triage/gui/pills-model.test.mjs packages/usage-and-triage/gui/quote-model.test.mjs packages/usage-and-triage/gui/tree-model.test.mjs packages/usage-and-triage/gui/triage-model.test.mjs && node packages/usage-and-triage/test/allowlist.test.mjs && bun test packages/keychain-guard/test packages/output-redactor/test packages/spawn-guard/test"
+  }
+}

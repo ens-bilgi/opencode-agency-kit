@@ -1,0 +1,14 @@
+{
+  "name": "opencode-keychain-guard",
+  "version": "1.0.0",
+  "license": "MIT",
+  "type": "module",
+  "description": "OpenCode 2 server plugin that blocks agent Keychain writes made outside the macOS `security` CLI.",
+  "exports": {
+    ".": "./index.ts"
+  },
+  "files": ["index.ts"],
+  "scripts": {
+    "test": "bun test test"
+  }
+}

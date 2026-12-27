@@ -1,0 +1,104 @@
+{
+  "updated": "2099-01-01T00:00:00+03:00",
+  "counts": { "needs": 2 },
+  "lead_link": "/session/ses_example1",
+  "needs": {
+    "asks": [
+      "01.01 client-a — Please confirm the delivery date for Project B. (The lead session, REF-123)"
+    ],
+    "asks_later": [
+      { "at": "2099-01-02T09:00:00+03:00", "text": "01.01 09:00", "unreadable": false }
+    ],
+    "drafts": [
+      {
+        "subject": "Project B — status update",
+        "to": "Client A",
+        "modified": "2099-01-01T08:00:00+03:00",
+        "send_at": "2099-01-02T09:00:00+03:00",
+        "web_link": "https://example.com/drafts/example1"
+      }
+    ],
+    "drafts_error": "",
+    "at_the_mac": [
+      { "lead": "Example: sign in to a website that needs a person at the machine", "text": "" }
+    ]
+  },
+  "coming_up": {
+    "one_shots": [
+      { "at": "2099-01-01T14:00:00+03:00", "text": "Example reminder for the owner", "target": "Telegram to the owner" },
+      { "at": "2099-01-01T16:00:00+03:00", "text": "Example wake for the lead session", "target": "lead session" }
+    ],
+    "scheduled_sends": []
+  },
+  "scheduled": {
+    "lead": [
+      {
+        "short": "example-job",
+        "what": "Example nightly job",
+        "schedule": "daily 02:00",
+        "next_run": "2099-01-02T02:00:00+03:00",
+        "last": "failed 01.01 02:00 (exit 1)",
+        "status_class": "failed",
+        "running": false,
+        "log_tail": ""
+      }
+    ],
+    "machine": []
+  },
+  "automations": [],
+  "running": {
+    "lead_tree": [
+      { "id": "ses_example1", "title": "Lead session", "updated": "2099-01-01T00:00:00+03:00", "state": "idle", "depth": 0, "tag": "lead", "directory": "/example/agency" }
+    ],
+    "groups": [
+      {
+        "rows": [
+          { "id": "ses_example2", "title": "orch: Build Project B", "updated": "2099-01-01T00:00:00+03:00", "state": "working", "depth": 0, "tag": "orch", "directory": "/example/client-a" }
+        ]
+      }
+    ]
+  },
+  "done": [
+    {
+      "slug": "client-a",
+      "project": "Client A",
+      "entries": [
+        { "text": "Example finished item for Project B", "date": "2099-01-01T10:00:00+03:00" }
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "slug": "client-a",
+      "data_p": "client-a",
+      "name": "Client A",
+      "state": "Active",
+      "now": "Example work in progress on Project B",
+      "next": "Example next step",
+      "who": "us",
+      "date": "2099-02-01",
+      "asof": "2099-01-01",
+      "old": false,
+      "old_why": "",
+      "asks": 1,
+      "working": 1,
+      "last_work": "2099-01-01T09:00:00+03:00",
+      "repo": "/example/client-a",
+      "repo_paths": ["/example/client-a"],
+      "plan": {
+        "pct": 40,
+        "goal": "Example goal",
+        "target": "2099-02-01",
+        "headline": "Phase 1 of 2",
+        "done": 2,
+        "total": 5,
+        "updated_date": "2099-01-01",
+        "phases": [
+          { "n": 1, "title": "Example phase one", "done": 2, "total": 2, "current": false },
+          { "n": 2, "title": "Example phase two", "done": 0, "total": 3, "current": true }
+        ]
+      }
+    }
+  ],
+  "errors": {}
+}

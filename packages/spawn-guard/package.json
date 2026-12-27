@@ -1,0 +1,14 @@
+{
+  "name": "opencode-spawn-guard",
+  "version": "1.0.0",
+  "license": "MIT",
+  "type": "module",
+  "description": "OpenCode 2 server plugin (plus a small CLI) that checks the model of subagent spawns: gated models, provider quota, and highest-effort variants. Rules are configured in a JSON file.",
+  "exports": {
+    ".": "./index.ts"
+  },
+  "files": ["index.ts", "cli.ts", "forecast.ts", "spawn-guard.rules.example.json", "model-chain.example.json"],
+  "scripts": {
+    "test": "bun test test"
+  }
+}

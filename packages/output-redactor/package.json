@@ -1,0 +1,14 @@
+{
+  "name": "opencode-output-redactor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "type": "module",
+  "description": "OpenCode 2 server plugin that scans tool results for credential-shaped strings; report-only by default, optional redaction.",
+  "exports": {
+    ".": "./index.ts"
+  },
+  "files": ["index.ts"],
+  "scripts": {
+    "test": "bun test test"
+  }
+}

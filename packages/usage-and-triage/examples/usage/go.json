@@ -1,0 +1,8 @@
+{
+  "windows": {
+    "rolling": { "percent": 10, "label": "Rolling limit", "resetsAtISO": "2099-01-01T01:00:00Z" },
+    "weekly": { "percent": 20, "label": "Weekly limit", "resetsAt": 4070908800 },
+    "monthly": { "percent": 30, "label": "Monthly limit", "resetsAt": 4070908800 }
+  },
+  "live": { "ok": true, "takenAtISO": "2099-01-01T00:00:00Z", "ageSeconds": 60 }
+}

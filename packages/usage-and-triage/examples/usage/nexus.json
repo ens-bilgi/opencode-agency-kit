@@ -1,0 +1,7 @@
+{
+  "windows": {
+    "session": { "percent": 0, "label": "5-hour session", "status": "not-open" },
+    "monthly": { "percent": 20, "label": "Monthly limit", "resetsAt": 4070908800 }
+  },
+  "live": { "ok": true, "takenAtISO": "2099-01-01T00:00:00Z", "ageSeconds": 60 }
+}

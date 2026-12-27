@@ -1,0 +1,25 @@
+{
+  "notCheapProviders": ["provider-c", "provider-chat"],
+  "gatedProviders": ["provider-router"],
+  "gatedPrefixes": ["provider-c/labs"],
+  "fastProviders": ["provider-a"],
+  "modeGatedProviders": {
+    "provider-b": ["fast", "ultrafast", "ultra-fast", "flex", "spot"]
+  },
+  "standardModels": {
+    "provider-b": "provider-b/model-small"
+  },
+  "volumeFloor": {
+    "variant": "high",
+    "models": [
+      "provider-a/model-small",
+      "provider-b/model-small",
+      "provider-d/model-small"
+    ]
+  },
+  "switches": [
+    { "from": "provider-a/model-small", "to": "provider-b/model-small" }
+  ],
+  "noAutoRecordProviders": ["provider-c"],
+  "bucketOutPercent": 60
+}

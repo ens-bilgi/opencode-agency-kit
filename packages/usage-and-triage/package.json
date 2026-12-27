@@ -1,0 +1,19 @@
+{
+  "name": "opencode-usage-and-triage",
+  "version": "1.1.2",
+  "license": "MIT",
+  "type": "module",
+  "description": "Usage pills (Claude/Codex/Go/Nexus) and a Triage panel (needs you, the tree of running sessions, coming up, projects) for OpenCode 2. Data only via the loopback allowlist in the server half.",
+  "exports": {
+    ".": "./src/server.js",
+    "./rpc": "./src/rpc.js",
+    "./gui-experimental": "./gui/plugin.toml"
+  },
+  "files": ["src", "gui", "examples"],
+  "scripts": {
+    "test": "node --test gui/pills-model.test.mjs gui/quote-model.test.mjs gui/tree-model.test.mjs gui/triage-model.test.mjs && node test/allowlist.test.mjs"
+  },
+  "dependencies": {
+    "@opencode/plugin": "2.6.6"
+  }
+}
